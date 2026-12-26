@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 14,
-    "latest_name": "1.1.10",
-    "min_code": 14,
-    "min_supported_code": 14,
+    "latest_code": 15,
+    "latest_name": "1.1.11",
+    "min_code": 15,
+    "min_supported_code": 15,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "내 진열대 인형 13종마다 전용 소리가 생겼어요! 왁뿌볼 위를 드래그하면 돌면서 연속으로 깨지고, 바깥 빈 곳은 360° 회전! 지금 바로 업데이트해 주세요!"
+    "message_ko": "인형뽑기·진열대·광고를 더 안정적으로 다듬었어요! 갑자기 닫히던 문제를 예방한 안정화 업데이트예요. 지금 바로 업데이트해 주세요!"
   },
   "updated_at": "2026-12-26"
 }
