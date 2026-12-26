@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 13,
-    "latest_name": "1.1.9",
-    "min_code": 13,
-    "min_supported_code": 13,
+    "latest_code": 14,
+    "latest_name": "1.1.10",
+    "min_code": 14,
+    "min_supported_code": 14,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "왁뿌볼이 무지개색 물감이 소용돌이치는 무지개볼로 바뀌었어요! 다 깨면 안에서 미니 인형이 짠! 하고 나와요. 지금 바로 업데이트해 주세요!"
+    "message_ko": "내 진열대 인형 13종마다 전용 소리가 생겼어요! 왁뿌볼 위를 드래그하면 돌면서 연속으로 깨지고, 바깥 빈 곳은 360° 회전! 지금 바로 업데이트해 주세요!"
   },
   "updated_at": "2026-12-26"
 }
