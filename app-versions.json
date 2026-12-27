@@ -17,5 +17,14 @@
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.munbanggutile",
     "message_ko": "해태·구미호·산군(백호)이 작은 날개를 펼치고 둥실 떠다녀요! 나머지 13종도 구름 방석·별가루·오로라와 함께 자연스럽게 업그레이드! 지금 업데이트해 주세요!"
+  },
+  "kkaebiblock": {
+    "latest_code": 4,
+    "latest_name": "1.0.3",
+    "min_code": 4,
+    "min_supported_code": 4,
+    "force": true,
+    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiblock",
+    "message_ko": "깨비 블록 새 버전이 나왔어요! 최신 버전으로 업데이트하고 더 편하게 즐겨 주세요!"
   }
 }
