@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 16,
-    "latest_name": "1.1.12",
-    "min_code": 16,
-    "min_supported_code": 16,
+    "latest_code": 18,
+    "latest_name": "1.1.14",
+    "min_code": 18,
+    "min_supported_code": 18,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "스퀴시 탭·푸딩·인형 18종·두더지 팡팡 미니게임이 추가됐어요! 추억의 빨간 뿅망치로 즐기는 30초 미니게임과 새 미니게임 허브를 만나 보세요. 지금 바로 업데이트해 주세요!"
+    "message_ko": "새 미니게임 '인형 키우기'와 상점 오픈! 뽀송 갈색곰·오리·판다·강아지·핑크 토끼와 함께 지금 업데이트해 주세요!"
   },
   "updated_at": "2026-12-27"
 }
