@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 18,
-    "latest_name": "1.1.14",
-    "min_code": 18,
-    "min_supported_code": 18,
+    "latest_code": 19,
+    "latest_name": "1.1.15",
+    "min_code": 19,
+    "min_supported_code": 19,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "새 미니게임 '인형 키우기'와 상점 오픈! 뽀송 갈색곰·오리·판다·강아지·핑크 토끼와 함께 지금 업데이트해 주세요!"
+    "message_ko": "두더지 팡팡이 파스텔 잔디밭으로 새단장! 빨간사과 뒷면 흰 실금도 사라졌어요. 지금 업데이트해 주세요!"
   },
   "updated_at": "2026-12-27"
 }
