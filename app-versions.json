@@ -35,5 +35,14 @@
     "force": false,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebirings",
     "message_ko": "깨비 고리: 한옥 도자기 탈출이 새로워졌어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
+  },
+  "kkaebirandy": {
+    "latest_code": 1,
+    "latest_name": "1.0.0",
+    "min_code": 1,
+    "min_supported_code": 1,
+    "force": false,
+    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebirandy",
+    "message_ko": "깨비 랜덤 디펜스: 한옥 수호전이 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
   }
 }
