@@ -59,9 +59,9 @@
     "latest_name": "1.0.0",
     "min_code": 1,
     "min_supported_code": 1,
-    "force": false,
+    "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebitidy",
-    "message_ko": "깨비 한옥 대청소가 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
+    "message_ko": "깨비 한옥 대청소 v1.0.0이 출시됐어요! 점선 자리로 쏙 정리하는 힐링 ASMR 정리 퍼즐로 업데이트해 주세요."
   },
   "kkaebihidden": {
     "latest_code": 1,
@@ -80,5 +80,23 @@
     "force": false,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebisurvival",
     "message_ko": "깨비 서바이벌: 도깨비의 밤이 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
+  },
+  "babypop": {
+    "latest_code": 6,
+    "latest_name": "1.1.2",
+    "min_code": 6,
+    "min_supported_code": 6,
+    "force": true,
+    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.babypop",
+    "message_ko": "깨비 애니멀 팝 v1.1.2가 출시됐어요! 깔끔해진 4탭 화면과 새 프로필, 뿔 없는 초귀염 깨비로 업데이트해 주세요."
+  },
+  "kkaebiline": {
+    "latest_code": 4,
+    "latest_name": "1.0.3",
+    "min_code": 4,
+    "min_supported_code": 4,
+    "force": true,
+    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiline",
+    "message_ko": "깨비 라인 v1.0.3이 출시됐어요! 4탭 통합 프로필과 백그라운드 즉시 음소거, 일시정지 확인으로 업데이트해 주세요."
   }
 }
