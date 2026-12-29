@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 23,
-    "latest_name": "1.1.19",
-    "min_code": 23,
-    "min_supported_code": 23,
+    "latest_code": 26,
+    "latest_name": "1.1.22",
+    "min_code": 26,
+    "min_supported_code": 26,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.19가 출시됐어요! 진화하는 인형뽑기 기계와 산처럼 쌓인 인형을 만나 보세요."
+    "message_ko": "깨비문방구 3D v1.1.22가 출시됐어요! 35종 복슬 펠트 인형, 6인 문방구 채팅방, 실시간 1:1 미니게임 4종으로 업데이트해 주세요."
   },
   "updated_at": "2026-12-29",
   "munbanggutile": {
