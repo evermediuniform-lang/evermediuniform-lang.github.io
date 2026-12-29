@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 26,
-    "latest_name": "1.1.22",
-    "min_code": 26,
-    "min_supported_code": 26,
+    "latest_code": 27,
+    "latest_name": "1.1.23",
+    "min_code": 27,
+    "min_supported_code": 27,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.22가 출시됐어요! 35종 복슬 펠트 인형, 6인 문방구 채팅방, 실시간 1:1 미니게임 4종으로 업데이트해 주세요."
+    "message_ko": "깨비문방구 3D v1.1.23이 출시됐어요! 진짜 유저 전용 6인 문방구 채팅방과 6자리 초대 코드, 혼자 연습(AI) 모드로 업데이트해 주세요."
   },
   "updated_at": "2026-12-29",
   "munbanggutile": {
@@ -82,13 +82,13 @@
     "message_ko": "깨비 서바이벌: 도깨비의 밤이 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
   },
   "babypop": {
-    "latest_code": 9,
-    "latest_name": "1.1.5",
-    "min_code": 9,
-    "min_supported_code": 9,
+    "latest_code": 10,
+    "latest_name": "1.1.6",
+    "min_code": 10,
+    "min_supported_code": 10,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.babypop",
-    "message_ko": "깨비 애니멀 팝 v1.1.5가 출시됐어요! 정면 벨벳 솜털 아바타 15종과 새 벨벳 카드, 무지개 초원 로딩창으로 업데이트해 주세요."
+    "message_ko": "깨비 애니멀 팝 v1.1.6이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리는 새 버전으로 업데이트해 주세요."
   },
   "kkaebiline": {
     "latest_code": 4,
