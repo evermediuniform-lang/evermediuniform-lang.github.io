@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 28,
-    "latest_name": "1.1.24",
-    "min_code": 28,
-    "min_supported_code": 28,
+    "latest_code": 30,
+    "latest_name": "1.1.26",
+    "min_code": 30,
+    "min_supported_code": 30,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.24가 출시됐어요! 3D 젤리 버튼과 큰 유리구 2개, 예쁜 커스텀 업데이트 팝업으로 업데이트해 주세요."
+    "message_ko": "깨비문방구 3D v1.1.26이 출시됐어요! 가볍고 빠른 원래 상단 메뉴로 즉시 전환돼요."
   },
   "updated_at": "2026-12-29",
   "munbanggutile": {
@@ -19,13 +19,13 @@
     "message_ko": "깨비 타일 v1.1.7이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리는 새 버전으로 업데이트해 주세요."
   },
   "kkaebiblock": {
-    "latest_code": 8,
-    "latest_name": "2.0.2",
-    "min_code": 8,
+    "latest_code": 9,
+    "latest_name": "2.0.3",
+    "min_code": 9,
     "min_supported_code": 4,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiblock",
-    "message_ko": "깨비 블록 v2.0.2가 출시됐어요! 6자리 코드로 친구와 겨루는 1:1 친구 대전과 AI 연습 대결로 업데이트해 주세요."
+    "message_ko": "깨비 블록 v2.0.3이 출시됐어요! 글씨 크기별 잘림·겹침 4곳을 깔끔하게 고쳤어요."
   },
   "kkaebiminhwa": {
     "latest_code": 2,
