@@ -1,0 +1,104 @@
+{
+ "updated_at": "2026-12-29",
+ "note": "Kkaebi Ent. 하단 크로스 프로모션 바 — 게임별 show_in_promo true/false (앱 재빌드 없이 노출 ON/OFF)",
+ "games": [
+  {
+   "key": "kkaebiwordstory",
+   "name": "깨비 동화 낱말록",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebiwordstory.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiwordstory",
+   "show_in_promo": false
+  },
+  {
+   "key": "munbanggutile",
+   "name": "깨비 타일",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/munbanggutile.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.munbanggutile",
+   "show_in_promo": true
+  },
+  {
+   "key": "babypop",
+   "name": "깨비 애니멀 팝",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/babypop.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.babypop",
+   "show_in_promo": true
+  },
+  {
+   "key": "malangtok",
+   "name": "깨비문방구 3D",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/malangtok.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebiblock",
+   "name": "깨비 블록",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebiblock.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiblock",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebitidy",
+   "name": "깨비 한옥 대청소",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebitidy.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebitidy",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebirings",
+   "name": "깨비 고리",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebirings.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebirings",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebirandy",
+   "name": "깨비 랜덤 디펜스",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebirandy.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebirandy",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebiminhwa",
+   "name": "깨비 민화 퍼즐",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebiminhwa.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiminhwa",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebiterritory",
+   "name": "깨비 영토전",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebiterritory.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiterritory",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebihidden",
+   "name": "숨은 깨비 찾기",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebihidden.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebihidden",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebisurvival",
+   "name": "깨비 서바이벌",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebisurvival.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebisurvival",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebiline",
+   "name": "깨비 라인",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebiline.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiline",
+   "show_in_promo": true
+  },
+  {
+   "key": "kkaebimatgo",
+   "name": "깨비 맞고",
+   "icon": "https://evermediuniform-lang.github.io/promo-icons/kkaebimatgo.png",
+   "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebimatgo",
+   "show_in_promo": false
+  }
+ ]
+}
