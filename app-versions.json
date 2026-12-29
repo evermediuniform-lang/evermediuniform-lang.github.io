@@ -1,22 +1,22 @@
 {
   "malangtok": {
-    "latest_code": 27,
-    "latest_name": "1.1.23",
-    "min_code": 27,
-    "min_supported_code": 27,
+    "latest_code": 28,
+    "latest_name": "1.1.24",
+    "min_code": 28,
+    "min_supported_code": 28,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.23이 출시됐어요! 진짜 유저 전용 6인 문방구 채팅방과 6자리 초대 코드, 혼자 연습(AI) 모드로 업데이트해 주세요."
+    "message_ko": "깨비문방구 3D v1.1.24가 출시됐어요! 3D 젤리 버튼과 큰 유리구 2개, 예쁜 커스텀 업데이트 팝업으로 업데이트해 주세요."
   },
   "updated_at": "2026-12-29",
   "munbanggutile": {
-    "latest_code": 9,
-    "latest_name": "1.1.6",
-    "min_code": 9,
-    "min_supported_code": 9,
+    "latest_code": 10,
+    "latest_name": "1.1.7",
+    "min_code": 10,
+    "min_supported_code": 10,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.munbanggutile",
-    "message_ko": "깨비 타일 v1.1.6이 출시됐어요! 정면 벨벳 솜털 아바타 21종과 새 벨벳 도깨비불, 한옥 노을 로딩창으로 업데이트해 주세요."
+    "message_ko": "깨비 타일 v1.1.7이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리는 새 버전으로 업데이트해 주세요."
   },
   "kkaebiblock": {
     "latest_code": 8,
@@ -28,13 +28,13 @@
     "message_ko": "깨비 블록 v2.0.2가 출시됐어요! 6자리 코드로 친구와 겨루는 1:1 친구 대전과 AI 연습 대결로 업데이트해 주세요."
   },
   "kkaebiminhwa": {
-    "latest_code": 1,
-    "latest_name": "1.0.0",
-    "min_code": 1,
-    "min_supported_code": 1,
+    "latest_code": 2,
+    "latest_name": "1.0.1",
+    "min_code": 2,
+    "min_supported_code": 2,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiminhwa",
-    "message_ko": "깨비 민화 퍼즐: 잃어버린 그림이 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
+    "message_ko": "깨비 민화 퍼즐 v1.0.1이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리는 새 버전으로 업데이트해 주세요."
   },
   "kkaebirings": {
     "latest_code": 1,
@@ -46,13 +46,22 @@
     "message_ko": "깨비 고리: 한옥 도자기 탈출이 새로워졌어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
   },
   "kkaebirandy": {
-    "latest_code": 1,
-    "latest_name": "1.0.0",
-    "min_code": 1,
-    "min_supported_code": 1,
+    "latest_code": 2,
+    "latest_name": "1.0.1",
+    "min_code": 2,
+    "min_supported_code": 2,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebirandy",
-    "message_ko": "깨비 랜덤 디펜스: 한옥 수호전이 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
+    "message_ko": "깨비 랜덤 디펜스 v1.0.1이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리는 새 버전으로 업데이트해 주세요."
+  },
+  "kkaebiterritory": {
+    "latest_code": 2,
+    "latest_name": "1.0.1",
+    "min_code": 2,
+    "min_supported_code": 2,
+    "force": true,
+    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiterritory",
+    "message_ko": "깨비 영토전 v1.0.1이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리고, 14일 출석 일차와 7·14일차 2배 보상까지 챙겨 보세요."
   },
   "kkaebitidy": {
     "latest_code": 2,
@@ -91,12 +100,12 @@
     "message_ko": "깨비 애니멀 팝 v1.1.6이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리는 새 버전으로 업데이트해 주세요."
   },
   "kkaebiline": {
-    "latest_code": 4,
-    "latest_name": "1.0.3",
-    "min_code": 4,
-    "min_supported_code": 4,
+    "latest_code": 5,
+    "latest_name": "1.0.4",
+    "min_code": 5,
+    "min_supported_code": 5,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiline",
-    "message_ko": "깨비 라인 v1.0.3이 출시됐어요! 4탭 통합 프로필과 백그라운드 즉시 음소거, 일시정지 확인으로 업데이트해 주세요."
+    "message_ko": "깨비 라인 v1.0.4가 출시됐어요! 새 아이콘과 로딩창, Google 로그인, 뿔 0개 깨비 28종과 깔끔해진 화면으로 업데이트해 주세요."
   }
 }
