@@ -8,24 +8,24 @@
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
     "message_ko": "깨비문방구 3D v1.1.19가 출시됐어요! 진화하는 인형뽑기 기계와 산처럼 쌓인 인형을 만나 보세요."
   },
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "munbanggutile": {
-    "latest_code": 7,
-    "latest_name": "1.1.4",
-    "min_code": 7,
-    "min_supported_code": 7,
+    "latest_code": 9,
+    "latest_name": "1.1.6",
+    "min_code": 9,
+    "min_supported_code": 9,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.munbanggutile",
-    "message_ko": "깨비 타일 v1.1.4가 출시됐어요! 새 로딩창과 통합 프로필, 깔끔해진 화면으로 업데이트해 주세요."
+    "message_ko": "깨비 타일 v1.1.6이 출시됐어요! 정면 벨벳 솜털 아바타 21종과 새 벨벳 도깨비불, 한옥 노을 로딩창으로 업데이트해 주세요."
   },
   "kkaebiblock": {
-    "latest_code": 7,
-    "latest_name": "2.0.1",
-    "min_code": 7,
+    "latest_code": 8,
+    "latest_name": "2.0.2",
+    "min_code": 8,
     "min_supported_code": 4,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiblock",
-    "message_ko": "깨비 블록: 클래식 퍼즐 v2.0.0 대개편! 8×8 & 낙하 블록 초깔끔 3버튼, 도깨비불 폭발, 상단 배너까지! 지금 업데이트해 주세요!"
+    "message_ko": "깨비 블록 v2.0.2가 출시됐어요! 6자리 코드로 친구와 겨루는 1:1 친구 대전과 AI 연습 대결로 업데이트해 주세요."
   },
   "kkaebiminhwa": {
     "latest_code": 1,
@@ -55,13 +55,13 @@
     "message_ko": "깨비 랜덤 디펜스: 한옥 수호전이 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
   },
   "kkaebitidy": {
-    "latest_code": 1,
-    "latest_name": "1.0.0",
-    "min_code": 1,
-    "min_supported_code": 1,
+    "latest_code": 2,
+    "latest_name": "1.0.1",
+    "min_code": 2,
+    "min_supported_code": 2,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebitidy",
-    "message_ko": "깨비 한옥 대청소 v1.0.0이 출시됐어요! 점선 자리로 쏙 정리하는 힐링 ASMR 정리 퍼즐로 업데이트해 주세요."
+    "message_ko": "깨비 한옥 대청소 v1.0.1이 출시됐어요! 스테이지 50개와 도감 60종 소품, 잔잔한 국악 BGM으로 더 넓어진 한옥을 정리해 보세요."
   },
   "kkaebihidden": {
     "latest_code": 1,
@@ -82,13 +82,13 @@
     "message_ko": "깨비 서바이벌: 도깨비의 밤이 새로 나왔어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
   },
   "babypop": {
-    "latest_code": 6,
-    "latest_name": "1.1.2",
-    "min_code": 6,
-    "min_supported_code": 6,
+    "latest_code": 9,
+    "latest_name": "1.1.5",
+    "min_code": 9,
+    "min_supported_code": 9,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.babypop",
-    "message_ko": "깨비 애니멀 팝 v1.1.2가 출시됐어요! 깔끔해진 4탭 화면과 새 프로필, 뿔 없는 초귀염 깨비로 업데이트해 주세요."
+    "message_ko": "깨비 애니멀 팝 v1.1.5가 출시됐어요! 정면 벨벳 솜털 아바타 15종과 새 벨벳 카드, 무지개 초원 로딩창으로 업데이트해 주세요."
   },
   "kkaebiline": {
     "latest_code": 4,
