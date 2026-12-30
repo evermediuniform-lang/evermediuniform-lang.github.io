@@ -1,14 +1,14 @@
 {
   "malangtok": {
-    "latest_code": 30,
-    "latest_name": "1.1.26",
-    "min_code": 30,
-    "min_supported_code": 30,
+    "latest_code": 32,
+    "latest_name": "1.1.28",
+    "min_code": 32,
+    "min_supported_code": 32,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.26이 출시됐어요! 가볍고 빠른 원래 상단 메뉴로 즉시 전환돼요."
+    "message_ko": "깨비문방구 3D v1.1.28이 출시됐어요! 6인 채팅방·오락실·딱지치기 연출이 더 깔끔해졌어요."
   },
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "munbanggutile": {
     "latest_code": 10,
     "latest_name": "1.1.7",
@@ -107,5 +107,14 @@
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiline",
     "message_ko": "깨비 라인 v1.0.4가 출시됐어요! 새 아이콘과 로딩창, Google 로그인, 뿔 0개 깨비 28종과 깔끔해진 화면으로 업데이트해 주세요."
+  },
+  "kkaebimatgo": {
+    "latest_code": 2,
+    "latest_name": "1.0.1",
+    "min_code": 2,
+    "min_supported_code": 2,
+    "force": true,
+    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebimatgo",
+    "message_ko": "깨비 맞고 v1.0.1이 출시됐어요! 7일 출석 자동 팝업과 보상을 만나 보세요."
   }
 }
