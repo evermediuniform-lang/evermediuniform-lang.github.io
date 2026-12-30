@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 34,
-    "latest_name": "1.1.30",
-    "min_code": 34,
-    "min_supported_code": 34,
+    "latest_code": 35,
+    "latest_name": "1.1.31",
+    "min_code": 35,
+    "min_supported_code": 35,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.30이 출시됐어요! 아담한 Lv.1 뽑기 기계·자동 리필·큰 피아노·신호등 3구 키캡을 만나 보세요!"
+    "message_ko": "깨비문방구 3D v1.1.31이 출시됐어요! 꽃 4구·큰 피아노·신호등 3구 키캡이 파스텔로 새 단장하고 상단 바도 미니 문방구 아이콘으로 바뀌었어요!"
   },
   "updated_at": "2026-12-30",
   "munbanggutile": {
