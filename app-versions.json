@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 32,
-    "latest_name": "1.1.28",
-    "min_code": 32,
-    "min_supported_code": 32,
+    "latest_code": 34,
+    "latest_name": "1.1.30",
+    "min_code": 34,
+    "min_supported_code": 34,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.28이 출시됐어요! 6인 채팅방·오락실·딱지치기 연출이 더 깔끔해졌어요."
+    "message_ko": "깨비문방구 3D v1.1.30이 출시됐어요! 아담한 Lv.1 뽑기 기계·자동 리필·큰 피아노·신호등 3구 키캡을 만나 보세요!"
   },
   "updated_at": "2026-12-30",
   "munbanggutile": {
