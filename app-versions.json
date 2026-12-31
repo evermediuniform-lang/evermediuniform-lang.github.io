@@ -28,22 +28,22 @@
     "message_ko": "깨비 블록 v2.0.3이 출시됐어요! 글씨 크기별 잘림·겹침 4곳을 깔끔하게 고쳤어요."
   },
   "kkaebiminhwa": {
+    "latest_code": 3,
+    "latest_name": "1.0.2",
+    "min_code": 3,
+    "min_supported_code": 3,
+    "force": true,
+    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiminhwa",
+    "message_ko": "깨비 민화 퍼즐 v1.0.2가 출시됐어요! 하트 5개·연승 버프·별 상자·새 7일 출석 카드가 추가됐어요. 업데이트 팝업의 [지금 업데이트]로 Play 스토어에서 업데이트해 주세요!"
+  },
+  "kkaebirings": {
     "latest_code": 2,
     "latest_name": "1.0.1",
     "min_code": 2,
     "min_supported_code": 2,
     "force": true,
-    "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebiminhwa",
-    "message_ko": "깨비 민화 퍼즐 v1.0.1이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리는 새 버전으로 업데이트해 주세요."
-  },
-  "kkaebirings": {
-    "latest_code": 1,
-    "latest_name": "1.0.0",
-    "min_code": 1,
-    "min_supported_code": 1,
-    "force": false,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebirings",
-    "message_ko": "깨비 고리: 한옥 도자기 탈출이 새로워졌어요! Play 스토어에서 최신 버전으로 업데이트해 주세요."
+    "message_ko": "깨비 고리 v1.0.1이 출시됐어요! 하트 5개·연승 버프·별 상자·새 7일 출석 카드가 추가됐어요. 업데이트 팝업의 [지금 업데이트]로 Play 스토어에서 업데이트해 주세요!"
   },
   "kkaebirandy": {
     "latest_code": 2,
@@ -64,13 +64,13 @@
     "message_ko": "깨비 영토전 v1.0.1이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리고, 14일 출석 일차와 7·14일차 2배 보상까지 챙겨 보세요."
   },
   "kkaebitidy": {
-    "latest_code": 2,
-    "latest_name": "1.0.1",
-    "min_code": 2,
-    "min_supported_code": 2,
+    "latest_code": 3,
+    "latest_name": "1.0.2",
+    "min_code": 3,
+    "min_supported_code": 3,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebitidy",
-    "message_ko": "깨비 한옥 대청소 v1.0.1이 출시됐어요! 스테이지 50개와 도감 60종 소품, 잔잔한 국악 BGM으로 더 넓어진 한옥을 정리해 보세요."
+    "message_ko": "깨비 한옥 대청소 v1.0.2가 출시됐어요! 하트 5개·연승 버프·별 상자·새 7일 출석 카드가 추가됐어요. 업데이트 팝업의 [지금 업데이트]로 Play 스토어에서 업데이트해 주세요!"
   },
   "kkaebihidden": {
     "latest_code": 1,
