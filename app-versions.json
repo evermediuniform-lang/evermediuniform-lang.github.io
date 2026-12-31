@@ -1,12 +1,12 @@
 {
   "malangtok": {
-    "latest_code": 36,
-    "latest_name": "1.1.32",
-    "min_code": 36,
-    "min_supported_code": 36,
+    "latest_code": 37,
+    "latest_name": "1.1.33",
+    "min_code": 37,
+    "min_supported_code": 37,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.malangtok",
-    "message_ko": "깨비문방구 3D v1.1.32가 출시됐어요! 인형뽑기 노란 스틱을 360° 사방으로 드래그해 집게를 움직이고, 처음 한 번 사용법 말풍선을 알려드려요! 꽃 4구 키캡도 잔선 없이 깔끔하게 눌려요!"
+    "message_ko": "깨비문방구 3D v1.1.33이 출시됐어요! 꽃 4구 키캡 눌림이 더 자연스러워지고, 업데이트 팝업에서 Play 스토어로 바로 이동할 수 있어요!"
   },
   "updated_at": "2026-12-31",
   "munbanggutile": {
