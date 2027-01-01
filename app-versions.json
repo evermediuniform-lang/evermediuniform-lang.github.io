@@ -64,13 +64,13 @@
     "message_ko": "깨비 영토전 v1.0.1이 출시됐어요! 하루 첫 접속 시 출석 체크 팝업이 자동으로 열리고, 14일 출석 일차와 7·14일차 2배 보상까지 챙겨 보세요."
   },
   "kkaebitidy": {
-    "latest_code": 5,
-    "latest_name": "1.0.4",
-    "min_code": 5,
-    "min_supported_code": 5,
+    "latest_code": 6,
+    "latest_name": "1.0.5",
+    "min_code": 6,
+    "min_supported_code": 6,
     "force": true,
     "store_url": "https://play.google.com/store/apps/details?id=com.evermedi.kkaebitidy",
-    "message_ko": "깨비 한옥 대청소 v1.0.4가 출시됐어요! 현대 한옥 안방·거실 20스테이지와 새 조선 보물 상자 아이콘이 적용됐어요. [지금 업데이트]로 Play 스토어에서 업데이트해 주세요!"
+    "message_ko": "깨비 한옥 방정리 : 대청소 v1.0.5가 출시됐어요! Kkaebi Ent. 전광판+글리치 오프닝(50%), 베이비 깨비 아바타 2종, 주아체 100% 통일, 더 시원한 물건 크기와 손맛이 적용됐어요. [지금 업데이트]로 Play 스토어에서 업데이트해 주세요!"
   },
   "kkaebihidden": {
     "latest_code": 1,
